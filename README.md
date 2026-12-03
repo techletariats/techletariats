@@ -6,14 +6,14 @@
 # make sure you're using the node version
 nvm use
 
-# install dependencies using npm
-npm i
+# install dependencies using pnpm
+pnpm install
 
 # launch next dev server on localhost
-npm run dev
+pnpm dev
 
 # run storybook on localhost
-npm run storybook
+pnpm storybook
 ```
 
 ## Git Workflow

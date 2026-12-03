@@ -1,0 +1,9 @@
+# pnpm 12 refuses to install when a dependency's build script is neither
+# allowed nor denied. Deny by default; allow only with a documented reason.
+allowBuilds:
+    # Postinstall only verifies the platform binary; used by Storybook/Vite.
+    esbuild: true
+    # Next.js uses prebuilt sharp binaries; no install script needed.
+    sharp: false
+    # Prebuilt binaries are used; no compile step needed.
+    unrs-resolver: false
