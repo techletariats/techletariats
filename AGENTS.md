@@ -49,9 +49,7 @@ Run lint, typecheck, format:check and build before calling a change done. The pr
 
 ## Notes
 
-- **techletariats.com** forwards to the Discord through Squarespace (2026-12-02). There's no Vercel
-  project for this site yet (techletariats.vercel.app belongs to someone else). See
-  `~/Developer/Documentation/` for the DNS steps.
+- **techletariats.com** is served by Vercel from `main` (set up 2026-12-02).
 - Keep project and team notes for Jade in `~/Developer/Documentation/`.
 
 <!-- BEGIN:nextjs-agent-rules -->
